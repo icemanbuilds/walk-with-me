@@ -1,6 +1,6 @@
 ---
 name: walk-with-me
-description: 'Voice tutor for learning walks, quiz, teach-back, discuss, briefing and role-play. Use chat-only or choose a store for notes and Dream.'
+description: 'Voice tutor for learning walks. Needs a memory store (Drive, Notion or Obsidian) to keep notes and progress; without one it runs chat-only. Modes: learn, quiz, teach-back, discuss.'
 license: MIT
 ---
 

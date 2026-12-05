@@ -7,6 +7,8 @@ Gain expert level knowledge on any topic.
 > "Ideally never absorb information without predicting it first. Then you can update both 1) your knowledge but also 2) your generative model."
 > Andrej Karpathy, 2017 ([post](https://x.com/karpathy/status/904807765931024384))
 
+To keep notes and progress between walks, Walk with Me needs access to a memory store: Google Drive, Notion or Obsidian. Without one it runs chat-only and saves nothing.
+
 Install: ask your AI to read [walk-with-me.md](https://raw.githubusercontent.com/icemanbuilds/walk-with-me/main/walk-with-me.md) and set it up for you.
 
 Walk with Me is a voice-first skill for learning while you walk. You talk with an AI about a paper, a repo or a topic, out loud and on your phone. Asking questions and making you predict first is how its learning mode works, which is the default Walk mode. It is one mode, not the whole skill.
