@@ -1,6 +1,8 @@
 # Walk with Me
 
-Go on walks with your AI agent. Talk through ideas and learn by being questioned, the Socratic way. Keep at it and you can build expert-level knowledge on any topic.
+Go on walks with your AI agents.  
+Discuss ideas, learn using the socratic method.  
+Gain expert level knowledge on any topic.
 
 > "Ideally never absorb information without predicting it first. Then you can update both 1) your knowledge but also 2) your generative model."
 > Andrej Karpathy, 2017 ([post](https://x.com/karpathy/status/904807765931024384))
