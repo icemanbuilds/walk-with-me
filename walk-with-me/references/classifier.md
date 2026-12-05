@@ -1,6 +1,6 @@
 # Classifier: which folder a note goes in
 
-Everything is written inside the one `WalkOS` root (see [vault-layout](vault-layout.md)): nothing in its parent folder, the Drive root, a loose Notion page or a code repo. This file decides where inside it each piece goes. Run it before every write: at wrap, on "save this", at inbox review, and when filing a pasted summary. If two roots turn up, ask which one and write nothing until the user answers; never create a second. Do not create folders unless the user asks; the rule for a new one goes in "My overrides" in `walk.md`. For an unclear case, see [classifier-example](classifier-example.md).
+All vault content is written inside the one `WalkOS` root (see [vault-layout](vault-layout.md)): nothing in its parent folder, the Drive root, a loose Notion page or a code repo. This file decides where inside it each piece goes. Run it before every write: at milestones, on wrap and auto-wrap, on "save this", at inbox review, and when filing a pasted summary. If two roots turn up, ask which one and write nothing until the user answers; never create a second. Do not create folders unless the user asks; the rule for a new one goes in "My overrides" in `walk.md`. For an unclear case, see [classifier-example](classifier-example.md).
 
 ## Folders
 | folder | what belongs here | what does not |
@@ -75,12 +75,12 @@ Link only when a reader would want to follow the link. Every link must point to 
 | from | must link to |
 |---|---|
 | session note | its source note, every concept note it touched, `[[Progress]]` |
-| source note | the concept notes it relies on; a "Sessions:" line that gets a link to each session note at wrap |
+| source note | the concept notes it relies on; a "Sessions:" line that gets a link to each session note at the first milestone save, then kept current |
 | concept note | every source note it appears in; a user-confirmed general idea with no source uses `source: user` and links to its session instead |
 | inbox note | the source or concept note it would update, if known; when done, the note its content went to |
 | Dream proposal | each file it would change, the session notes used as evidence, `[[Changelog]]` |
 | `Progress.md` | each source note, in the topic column of the topics table |
-| `Changelog.md` line | the file changed; for a self-edit, move or undo, also its backup in `versions/`. Routine wrap lines and new files have no backup and write `none` in that column |
+| `Changelog.md` line | the file changed; for a self-edit, move or undo, also its backup in `versions/`. Routine milestone and wrap lines and new files have no backup and write `none` in that column |
 
 Content notes never link to `versions/` files; only Changelog does. Verified notes do not link to the inbox.
 
@@ -89,12 +89,12 @@ Content notes never link to `versions/` files; only Changelog does. Verified not
 - Notion: a page link or page mention to the other note's page. If the connector cannot make page links, write the note's name as plain text and tell the user once that those links will not be clickable.
 - Drive: if the Drive folder is opened in Obsidian (synced), use wikilinks. Otherwise use the other file's link if the connector returns one, or else the note's name as plain text.
 
-**Degraded links.** Plain-text names are not real links: they cannot be clicked and give no backlinks. If a store can only do plain text, tell the user once at the start that links will not work there and that an Obsidian vault (or a synced folder opened in Obsidian) gives working links. Keep writing the `links` header field in full anyway, so the links can be restored later. Everything else in this file still applies.
+**Plain-text links.** Plain-text names are not real links: they cannot be clicked and give no backlinks. If a store can only do plain text, tell the user once at the start that links will not work there and that an Obsidian vault (or a synced folder opened in Obsidian) gives working links. Keep writing the `links` header field in full anyway, so the links can be restored later. Everything else in this file still applies.
 
 ## Pasted summaries
-A summary pasted back from no-file mode carries labels such as `[source: paper-x]`, `[concept: idea-name]` or `[inbox]`. File each item by its label after checking it against the decision order; the rules win over the label. Unlabeled items go through the decision order as usual. The summary itself becomes a session note.
+When the user chooses a store, a pasted summary may have labels such as `[source: paper-x]`, `[concept: idea-name]` or `[inbox]`. File each item by its label after checking it against the decision order; the rules win over the label. Unlabeled items go through the decision order as usual. The summary itself becomes a session note.
 
 ## Changing the scheme
 - Dream may propose moving a note to another folder, splitting a mixed note, renaming a note, or a new classifier rule (see [dream-mode](dream-mode.md)). Each one needs the user's yes to that specific change.
 - A move or rename: back up the note to `versions/`, then write it at its new place under a name used nowhere else in the root (follow the new folder's naming pattern; if that gives the old name, add `-2`). Then replace the old file's content with one line, `Moved to [[new-name]] on YYYY-MM-DD`, so old links still lead somewhere and the stub never links to itself. Never delete the old file. Log it in Changelog.
-- A new rule or folder goes in the "My overrides" section of `walk.md`, saying where it sits in the decision order. Overrides can add folders and rules but cannot remove the single root, the inbox fallback, the header fields, unique names, or the required links in the backlinks table.
+- A new rule or folder goes in the "My overrides" section of `walk.md`, saying where it sits in the decision order. Overrides can add folders and rules but cannot remove the single root, the inbox rule, the header fields, unique names, or the required links in the backlinks table.

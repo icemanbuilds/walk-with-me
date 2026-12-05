@@ -14,7 +14,7 @@ links: ["[[paper-attention-basics]]", "[[softmax-saturation]]", "[[Progress]]"]
 ---
 ```
 
-The session links to its source, to the concept it touched (note 3) and to Progress. At wrap, `[[2026-11-26_0745_walk]]` is added to the "Sessions:" line of the paper's source note.
+The session links to its source, to the concept it touched (note 3) and to Progress. At the first milestone save, `[[2026-11-26_0745_walk]]` is added to the "Sessions:" line of the paper's source note.
 
 ## 2. What the paper's key idea is
 The user explained, and confirmed against the paper, why attention scores are divided by the square root of the key size. Rules 1 to 6 do not match (it is checked, not a session record). Rule 7 matches: it is about one paper. It is added as a section in the existing `sources/paper-attention-basics.md` (tie-break: add to an existing note first). No new file.
@@ -58,16 +58,16 @@ At a crossing the user said: "I remember things better when I explain them out l
 
 Review at the start of the next session: the tutor says "Your note about explaining out loud: keep it as a general idea in concepts, or make it a rule in your overrides?" The user says keep it as an idea. It becomes `concepts/explaining-out-loud.md` with `source: user` and a link to the session that recorded it, and the inbox note gets `status: done` and a link to `[[explaining-out-loud]]`.
 
-## The same morning in no-file mode
-Without file access, the wrap the user copies looks like this:
+## The same morning in chat-only use
+In chat-only use, say "copy this" and read this wrap aloud:
 
 ```
-1. 2026-11-26, paper on attention [source: paper-attention-basics]
-2. Understood: why scores are scaled [source: paper-attention-basics]; softmax saturation [concept: softmax-saturation]; repo uses one event loop [source: repo-tiny-http-server]
-3. Gaps: what happens with very long inputs [source: paper-attention-basics]
+1. 2026-11-26, paper on attention
+2. Understood: why scores are scaled; softmax saturation; repo uses one event loop
+3. Gaps: what happens with very long inputs
 4. Score: 6/10, got the why, missed what breaks
-5. Pending: repo caches for 60 seconds? [inbox]; explaining out loud helps me remember [inbox]
+5. Pending: repo caches for 60 seconds?; explaining out loud helps me remember
 6. Next: what breaks when the input is twice as long?
 ```
 
-Pasted into a session with file access later, each item is filed by its label after a check against the decision order, and the summary becomes a session note.
+If the user later chooses a store and asks to file this wrap, apply the decision order to each item and create a session note.

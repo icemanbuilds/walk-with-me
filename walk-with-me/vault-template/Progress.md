@@ -2,7 +2,7 @@
 Back to [[walk]]
 
 ## topics
-The topic column links to the source note, for example `[[paper-example]]`.
+The topic column links to an existing source note.
 
 | topic | times_studied | confidence | status | coverage |
 |---|---|---|---|---|

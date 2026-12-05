@@ -1,6 +1,6 @@
 # Walk with Me
 
-This folder is the Walk with Me vault, WalkOS. It is the one root folder: everything the skill writes goes inside it, and nothing goes outside it. The rules are not in this file: they live in the installed walk-with-me skill (`SKILL.md` and its `references/`). This file only holds your own overrides.
+This folder is the Walk with Me vault, WalkOS. It is the one root folder: everything the skill writes goes inside it, with a separate consent-only exception for harness memory at setup and wrap. The rules are not in this file: they live in the installed walk-with-me skill (`SKILL.md` and its `references/`). This file only holds your own overrides.
 
 If the walk-with-me skill is not installed in the tool you are using, install it, or paste the standalone tutor prompt from the skill's `references/no-file-mode.md` at the start of the chat.
 
@@ -19,4 +19,4 @@ Root files: [[Progress]], [[Changelog]].
 Dream mode may propose changes to the "My overrides" section, or moving a note to another folder, and applies one only after you say yes. It backs up the file to versions first and logs the change in [[Changelog]].
 
 ## My overrides
-Write rules in your own words, one per line. Example: "Quiz mode by default." A new folder needs a rule here that says what goes in it and where it sits in the classifier's decision order. Leave empty to use the skill as is.
+The AI records your approved rules here, one per line. A new folder needs a rule here that says what goes in it and where it sits in the classifier's decision order. Leave empty to use the skill as is.
