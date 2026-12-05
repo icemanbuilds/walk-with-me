@@ -1,0 +1,1 @@
+This folder is the Walk with Me vault root (WalkOS). Use the walk-with-me skill; write only inside this folder, in the subfolder the skill's classifier picks. Read walk.md in this folder for the user's overrides.
