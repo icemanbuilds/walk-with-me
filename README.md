@@ -7,17 +7,17 @@ Gain expert level knowledge on any topic.
 > "Ideally never absorb information without predicting it first. Then you can update both 1) your knowledge but also 2) your generative model."
 > Andrej Karpathy, 2017 ([post](https://x.com/karpathy/status/904807765931024384))
 
-Walk with Me is a voice-first skill for learning while you walk. You talk with an AI about a paper, a repo or a topic, out loud and on your phone, and it teaches by asking questions.
+Walk with Me is a voice-first skill for learning while you walk. You talk with an AI about a paper, a repo or a topic, out loud and on your phone. Asking questions and making you predict first is how its learning mode works, which is the default Walk mode. It is one mode, not the whole skill.
 
-It asks what the thing is, why it was built that way, and what would happen if you did it another way. Then it keeps asking "why?" until you reach a first principle or say "I don't know". Both count as an ending. It scores you out of 10, and when it can write files it keeps session logs and a streak.
+In learning mode it asks what the thing is, why it was built that way, and what would happen if you did it another way. Then it keeps asking "why?" until you reach a first principle or say "I don't know". Both count as an ending. It scores you out of 10, and when it can write files it keeps session logs and a streak.
 
 Use it when there is something you keep meaning to understand and you have half an hour with your phone in your pocket.
 
-The tutor works from that idea. It will not explain anything until you have guessed. If the guess is wrong, it asks one smaller question. If you miss again, or say "I don't know", it gives the answer in one sentence and asks you to say it back. Karpathy has no connection to this project.
+Learning mode works from that idea. In that mode it will not explain anything until you have guessed. If the guess is wrong, it asks one smaller question. If you miss again, or say "I don't know", it gives the answer in one sentence and asks you to say it back. Karpathy has no connection to this project.
 
 ## Built for voice
 
-This is made to be spoken, mostly from a phone while you walk. Short turns, one question at a time, nothing read out as a list. The vault, logs and streak are optional extras for when the app can write files.
+This is made to be spoken, mostly from a phone while you walk. In learning mode that means short turns, one question at a time, nothing read out as a list. The vault, logs and streak are optional extras for when the app can write files.
 
 Voice apps and tools where you can use it. Facts below come from each vendor's own docs, checked 2026-12-05. Apps change, so check again if something is off.
 
@@ -60,7 +60,7 @@ If it senses you want a deep dive into something, it asks once: "want to walk th
 
 ## Modes
 
-Walk is the default and runs the loop above.
+Walk is the default learning (Socratic) mode and runs the loop above. Predict-first applies to it, and the other modes below work differently.
 
 Quiz asks one question at a time, scores it out of 10, gives one sentence of reason and moves on.
 
