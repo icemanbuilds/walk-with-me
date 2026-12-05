@@ -1,13 +1,15 @@
 # Walk with Me
 
+Go on walks with your AI agent. Talk through ideas and learn by being questioned, the Socratic way. Keep at it and you can build expert-level knowledge on any topic.
+
+> "Ideally never absorb information without predicting it first. Then you can update both 1) your knowledge but also 2) your generative model."
+> Andrej Karpathy, 2017 ([post](https://x.com/karpathy/status/904807765931024384))
+
 Walk with Me is a voice-first skill for learning while you walk. You talk with an AI about a paper, a repo or a topic, out loud and on your phone, and it teaches by asking questions.
 
 It asks what the thing is, why it was built that way, and what would happen if you did it another way. Then it keeps asking "why?" until you reach a first principle or say "I don't know". Both count as an ending. It scores you out of 10, and when it can write files it keeps session logs and a streak.
 
 Use it when there is something you keep meaning to understand and you have half an hour with your phone in your pocket.
-
-> "Ideally never absorb information without predicting it first. Then you can update both 1) your knowledge but also 2) your generative model."
-> Andrej Karpathy, 2017 ([post](https://x.com/karpathy/status/904807765931024384))
 
 The tutor works from that idea. It will not explain anything until you have guessed. If the guess is wrong, it asks one smaller question. If you miss again, or say "I don't know", it gives the answer in one sentence and asks you to say it back. Karpathy has no connection to this project.
 
